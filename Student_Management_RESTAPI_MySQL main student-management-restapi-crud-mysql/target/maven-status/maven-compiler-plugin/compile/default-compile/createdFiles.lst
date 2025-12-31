@@ -1,0 +1,5 @@
+com\springboot\controller\StudentController.class
+com\springboot\model\Student.class
+com\springboot\service\StudentService.class
+com\springboot\repository\StudentRepository.class
+com\springboot\App.class
